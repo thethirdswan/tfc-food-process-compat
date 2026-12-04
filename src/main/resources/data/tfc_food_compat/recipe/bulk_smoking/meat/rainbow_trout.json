@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"cookingtime": 100,
+	"experience": 0,
+	"ingredient": {
+		"item": "tfc:food/rainbow_trout"
+	},
+	"result": {
+		"count": 1,
+		"id": "tfc:food/cooked_rainbow_trout"
+	},
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 17
+	}
+}

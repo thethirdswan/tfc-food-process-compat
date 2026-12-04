@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:smoking",
+	"category": "food",
+	"cookingtime": 100,
+	"experience": 0,
+	"ingredient": {
+		"item": "tfc:food/bear"
+	},
+	"result": {
+		"count": 1,
+		"id": "tfc:food/cooked_bear"
+	},
+	"_kubejs_changed_marker": {
+		"source": "server_scripts:mi_macerat-ore_datagen.js",
+		"line": 17
+	}
+}
