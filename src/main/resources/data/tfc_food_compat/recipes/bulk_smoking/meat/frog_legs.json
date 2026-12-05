@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "tfc:food/frog_legs"
+      }
+    },
+  "result": "tfc:food/cooked_frog_legs",
+  "experience": 0,
+  "cookingtime": 250
+}
